@@ -1,0 +1,113 @@
+[
+  {
+    "id": 1,
+    "tema": "listas-espera-salud",
+    "pregunta": "¿Cómo preferirías que se aborden las listas de espera en hospitales públicos?",
+    "opciones": {
+      "A) Aumentar la infraestructura y ampliar horarios en pabellones": ["Evelyn Matthei", "Jeanette Jara", "Franco Parisi"],
+      "B) Integrar prestadores privados bajo convenio con Fonasa": ["José Antonio Kast", "Evelyn Matthei"],
+      "C) Centralizar el sistema en un servicio estatal único de salud": ["Eduardo Artés"],
+      "D) Modernizar Fonasa y fijar plazos máximos obligatorios (\"Listas de Espera Cero\")": ["Marco Enríquez-Ominami (ME-O)"]
+    }
+  },
+  {
+    "id": 2,
+    "tema": "financiamiento-educacion-superior",
+    "pregunta": "¿Cuál debería ser el modelo de financiamiento para estudiantes universitarios?",
+    "opciones": {
+      "A) Crédito blando sin intermediación bancaria (similar al CAE, pero más justo)": ["Evelyn Matthei"],
+      "B) Educación superior gratuita y garantizada por el Estado": ["Eduardo Artés", "Jeanette Jara"],
+      "C) Mantener pagos, pero con un límite de ingreso que exima a los más vulnerables": ["Jeanette Jara"],
+      "D) Sistema de vouchers o financiamiento directo a estudiantes y familias": ["Johannes Kaiser"]
+    }
+  },
+  {
+    "id": 3,
+    "tema": "migracion-fronteras",
+    "pregunta": "¿Cuál debería ser la prioridad en materia migratoria?",
+    "opciones": {
+      "A) Control estricto y expulsión inmediata de quienes ingresen irregularmente": ["José Antonio Kast", "Evelyn Matthei", "Johannes Kaiser"],
+      "B) Política humanitaria con regularización para quienes tengan arraigo laboral": ["Harold Mayne-Nicholls", "Jeanette Jara"],
+      "C) Control inteligente con tecnología de punta (IA, drones, sensores)": ["Marco Enríquez-Ominami (ME-O)", "Harold Mayne-Nicholls"],
+      "D) Política soberana y antiimperialista, sin alinearse a potencias extranjeras": ["Eduardo Artés"]
+    }
+  },
+  {
+    "id": 4,
+    "tema": "crecimiento-economico",
+    "pregunta": "¿Qué enfoque económico te representa más?",
+    "opciones": {
+      "A) Crecimiento acelerado mediante reducción de impuestos": ["Evelyn Matthei", "José Antonio Kast", "Johannes Kaiser"],
+      "B) Estado activo con impuestos progresivos y plan de inversiones estratégicas": ["Marco Enríquez-Ominami (ME-O)", "Jeanette Jara"],
+      "C) Planificación estatal centralizada y control de monopolios": ["Eduardo Artés"],
+      "D) Fomentar inversión privada, simplificar permisos y respetar la propiedad": ["Harold Mayne-Nicholls", "Franco Parisi"]
+    }
+  },
+  {
+    "id": 5,
+    "tema": "seguridad-delincuencia",
+    "pregunta": "¿Qué medidas te parecen más efectivas para mejorar la seguridad?",
+    "opciones": {
+      "A) Aumentar carabineros y construir más cárceles": ["Evelyn Matthei", "José Antonio Kast"],
+      "B) Tecnología y análisis de inteligencia (IA, cámaras, agencia especializada)": ["Franco Parisi", "Marco Enríquez-Ominami (ME-O)", "Harold Mayne-Nicholls"],
+      "C) Guardia municipal de proximidad y control de armas": ["Jeanette Jara"],
+      "D) Enfoque comunitario y social, con prevención en jóvenes": ["Harold Mayne-Nicholls", "Eduardo Artés"]
+    }
+  },
+  {
+    "id": 6,
+    "tema": "empleo-condiciones-laborales",
+    "pregunta": "¿Cuál de estas ideas te parece más adecuada para impulsar el empleo?",
+    "opciones": {
+      "A) Subsidio directo a mujeres y flexibilización laboral": ["Evelyn Matthei"],
+      "B) Agencia Nacional de Empleo y postnatal masculino ampliado": ["Jeanette Jara"],
+      "C) Menos empleados públicos y sistema de vouchers de capacitación": ["Johannes Kaiser"],
+      "D) Derecho al trabajo garantizado y jornada laboral de 35 horas": ["Eduardo Artés"],
+      "E) Empleo verde y reforestación masiva": ["Marco Enríquez-Ominami (ME-O)"]
+    }
+  },
+  {
+    "id": 7,
+    "tema": "inteligencia-artificial-ciencia",
+    "pregunta": "¿Qué rol debería tener la tecnología en el desarrollo del país?",
+    "opciones": {
+      "A) Crear una estrategia nacional de IA y un satélite de comunicaciones": ["Evelyn Matthei"],
+      "B) Capacitar masivamente a la población en herramientas tecnológicas": ["Jeanette Jara"],
+      "C) Impulsar una política industrial basada en IA, minería verde e hidrógeno": ["Marco Enríquez-Ominami (ME-O)", "Harold Mayne-Nicholls"],
+      "D) Retomar un modelo de control centralizado con IA (tipo proyecto Synco)": ["Eduardo Artés"]
+    }
+  },
+  {
+    "id": 8,
+    "tema": "rol-estado-salud-educacion",
+    "pregunta": "¿Cómo debería participar el Estado en la provisión de servicios públicos?",
+    "opciones": {
+      "A) Coordinador junto a privados (mixto)": ["Evelyn Matthei", "Harold Mayne-Nicholls"],
+      "B) Proveedor único y gratuito": ["Eduardo Artés", "Jeanette Jara"],
+      "C) Subsidiario, entregando vouchers y libertad de elección": ["Johannes Kaiser", "José Antonio Kast"],
+      "D) Estado emprendedor con inversión en innovación y eficiencia": ["Marco Enríquez-Ominami (ME-O)", "Franco Parisi"]
+    }
+  },
+  {
+    "id": 9,
+    "tema": "politica-exterior",
+    "pregunta": "¿Qué enfoque internacional prefieres?",
+    "opciones": {
+      "A) Autonomía estratégica y relaciones pragmáticas": ["Evelyn Matthei", "Harold Mayne-Nicholls"],
+      "B) Alineación soberana y socialista, cercana a Cuba, China y Venezuela": ["Eduardo Artés"],
+      "C) Cooperación científica y lucha contra el crimen transnacional": ["Evelyn Matthei", "Marco Enríquez-Ominami (ME-O)", "Jeanette Jara"],
+      "D) Supremacía de la soberanía nacional y enfoque bilateral": ["Johannes Kaiser", "José Antonio Kast"]
+    }
+  },
+  {
+    "id": 10,
+    "tema": "modelo-sociedad",
+    "pregunta": "¿Qué visión general te representa más?",
+    "opciones": {
+      "A) Orden, autoridad y seguridad jurídica": ["José Antonio Kast", "Evelyn Matthei", "Johannes Kaiser"],
+      "B) Estado solidario, con protección social e igualdad": ["Jeanette Jara", "Marco Enríquez-Ominami (ME-O)"],
+      "C) Transformación estructural hacia un sistema socialista": ["Eduardo Artés"],
+      "D) Estado moderado, con innovación, acuerdos y colaboración público-privada": ["Harold Mayne-Nicholls", "Franco Parisi"]
+    }
+  }
+]

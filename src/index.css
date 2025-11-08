@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chile-red: #DA291C;
+  --color-chile-blue: #0039A6;
+  --color-chile-white: #FFFFFF;
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #213547;
+  background-color: #ffffff;
+  
+  /* CSS custom properties for direct use */
+  --chile-red: #DA291C;
+  --chile-blue: #0039A6;
+  --chile-white: #FFFFFF;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}

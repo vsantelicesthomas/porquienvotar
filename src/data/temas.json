@@ -1,0 +1,378 @@
+{
+  "Salud": {
+    "Evelyn Matthei": [
+      "Reducir listas de espera con más infraestructura y pabellones funcionando en horario extendido.",
+      "Implementar un plan de infraestructura hospitalaria 30-30-30 para 2030.",
+      "Emitir una Alerta Sanitaria Oncológica desde el día uno, ampliando la atención oncológica hasta las 22:00 horas.",
+      "Crear una nueva cobertura AUGE o GES de medicamentos en 2026.",
+      "Incluir programas de fertilización al GES."
+    ],
+    "Franco Parisi": [
+      "Implementación de una Ficha Clínica Electrónica Única y Universal.",
+      "Implementar pilotos de Atenciones Médicas Grupales (GMVs) para patologías pre-clasificadas.",
+      "Estrategia nacional de seis ejes para listas de espera, incluyendo la ampliación de cobertura con compras privadas y extensión de turnos (incluyendo cirugías en horario nocturno).",
+      "Implementar una Guía Clínica Nacional para fibromialgia y síndrome de fatiga crónica."
+    ],
+    "José Antonio Kast": [
+      "Declarar un Estado de Emergencia Sanitaria Nacional para habilitar el uso de todos los recursos disponibles.",
+      "Depuración nacional de listas de espera.",
+      "Consolidar una red de prestadores privados bajo convenio con Fonasa para facilitar la derivación de pacientes en especialidades y cirugías.",
+      "Implementar el Modelo Step Care (atención escalonada por complejidad)."
+    ],
+    "Jeanette Jara": [
+      "Garantizar que los exámenes demoren máximo 6 meses y que nadie espere más de 1 año por atención de especialista o cirugía.",
+      "Realizar 50.000 cirugías adicionales el primer año (optimizando el uso de pabellones, incluyendo fines de semana).",
+      "Implementar el Sistema Nacional de Distribución Inteligente que entregará medicamentos gratuitos a domicilio para enfermos crónicos de Fonasa y mayores de 65 años.",
+      "El 80% de los CESFAM funcionará en horario extendido (08:00-20:00) y fines de semana.",
+      "Crear una Red Nacional de Centros de Cáncer y establecer prioridad absoluta para la cirugía de cáncer."
+    ],
+    "Eduardo Artés": [
+      "Garantizar el derecho a la salud integral en la nueva constitución, basado en un sistema único y estatal.",
+      "Socializar los grandes monopolios de la salud.",
+      "Como medida de emergencia, abrir las clínicas y hospitales militares a la sociedad.",
+      "Ampliar gradualmente el GES hasta que el sistema público cubra totalmente el coste del tratamiento de cualquier enfermedad."
+    ],
+    "Marco Enríquez-Ominami (ME-O)": [
+      "Reforzar la Agencia Nacional del Medicamento (ANAMED) para eliminar el IVA a los medicamentos y reducir el costo promedio en un 30%.",
+      "Fijar plazos máximos obligatorios de resolución (Listas de Espera Cero), con cirugías electivas en máx. 6 meses y cáncer en máx. 90 días.",
+      "Plan 20–20 de infraestructura hospitalaria.",
+      "Modernizar FONASA, transformándola en un pagador único, transparente y eficaz.",
+      "Implementar una Red Nacional de Urgencia Psiquiátrica 24/7."
+    ],
+    "Johannes Kaiser": [
+      "Entregar un voucher de salud para obtener una solución integral a la población vulnerable.",
+      "Reducción del 60% de las prestaciones GES por cáncer en 6 meses.",
+      "Ley de Soberanía Digital Médica para establecer que la información médica es propiedad exclusiva del paciente.",
+      "Implementación real de la ficha clínica única a nivel nacional."
+    ],
+    "Harold Mayne-Nicholls": [
+      "Retomar la discusión sobre el precio de medicamentos para avanzar hacia precios justos.",
+      "Crear Centros Comunitarios de Salud Mental en cada servicio de salud.",
+      "Aumentar la cobertura en salud mental, buscando la asignación del 5% del presupuesto de salud recomendado por la OMS.",
+      "Ficha Médica Electrónica Única (FMEU) interoperable."
+    ]
+  },
+  "Educación": {
+    "Evelyn Matthei": [
+      "Ampliar la cobertura de jardín infantil con participación de privados.",
+      "Aspirar a que el 100% de los niños aprendan a leer en primero básico.",
+      "Modificar el Sistema de Admisión Escolar para permitir la selección por mérito desde séptimo básico.",
+      "Sustituir el CAE por un crédito blando sin intermediación bancaria.",
+      "Crear una red de liceos técnicos de excelencia."
+    ],
+    "Franco Parisi": [
+      "Promover el desarrollo del espíritu emprendedor en la Educación Media Técnico Profesional (EMTP) mediante un cambio curricular que incorpore creatividad y economía digital.",
+      "Hacer que la Certificación SINCAE sea obligatoria para todas las escuelas al 2030 (Escuelas Sostenibles)."
+    ],
+    "José Antonio Kast": [
+      "Reafirmar el derecho preferente de los padres a educar y la libertad de elegir el establecimiento educativo.",
+      "Promover la diversidad de proyectos educativos.",
+      "Duplicar la cobertura del sistema Salas Cuna Universal en colaboración con proveedores privados."
+    ],
+    "Jeanette Jara": [
+      "Impulsar una Actualización Curricular para el siglo XXI centrada en habilidades, incluyendo formación ciudadana y afectividad/sexualidad integral.",
+      "Crear una Red de 70 Liceos de Educación Técnico Profesional pública de excelencia.",
+      "Reducción drástica de la carga administrativa para docentes.",
+      "Ampliar a $750.000 el límite de ingreso excluido de pago en el nuevo sistema de financiamiento a la Educación Superior."
+    ],
+    "Eduardo Artés": [
+      "Garantizar el derecho a la educación superior, laica, de calidad y orientada al proceso de industrialización.",
+      "Preferencia a los colegios técnicos profesionales de enseñanza secundaria e integrarlos a la producción nacional.",
+      "Desarrollar un sistema de salas cunas y jardines infantiles integrados directamente en los lugares de trabajo."
+    ],
+    "Marco Enríquez-Ominami (ME-O)": [
+      "Universalizar la educación inicial gratuita desde los 2 años.",
+      "Crear 300.000 nuevos cupos.",
+      "Crear 100 Liceos Bicentenarios técnico-profesionales en regiones, alineados con los clústeres productivos.",
+      "Garantizar el acceso universal a Internet de alta velocidad a las 3.000 escuelas públicas."
+    ],
+    "Johannes Kaiser": [
+      "Implementar el Voucher Educativo para empoderar a los padres en la elección.",
+      "Erradicar el adoctrinamiento ideológico.",
+      "Implementar un Currículum Flexible.",
+      "Promover las Cooperativas Educacionales."
+    ],
+    "Harold Mayne-Nicholls": [
+      "Establecer cero tolerancia a la deserción y ausentismo (con monitores comunitarios).",
+      "Integrar la Inteligencia Artificial en la educación escolar.",
+      "Crear el Instituto Nacional para la Mejora Educativa (INME), un organismo público autónomo, para evaluar políticas y proponer estándares.",
+      "Aumentar las horas de Educación Física en enseñanza básica a 2 horas diarias."
+    ]
+  },
+  "Migración": {
+    "Evelyn Matthei": [
+      "Crear una Policía Militar Fronteriza.",
+      "Instalar barreras físicas y tecnología en rutas de ingreso clandestino.",
+      "Construir dos centros de expulsión para retener a migrantes irregulares.",
+      "Expulsar a 3.000 extranjeros condenados.",
+      "Eliminar privilegios a migrantes irregulares, como el cupo a jardines JUNJI."
+    ],
+    "Franco Parisi": [
+      "Modificar el Reglamento de la Ley de Migración para limitar a los extranjeros con certificado de residencia temporal en trámite para solicitar una patente comercial."
+    ],
+    "José Antonio Kast": [
+      "Recuperar el control total de las fronteras y asegurar el cierre a la migración ilegal.",
+      "Iniciar la persecución penal condicionada a la expulsión del migrante irregular.",
+      "Utilizar todas las herramientas para facilitar la salida o expulsión de migrantes ilegales."
+    ],
+    "Jeanette Jara": [
+      "Establecer un Sistema de ordenamiento laboral migratorio basado en Ofertas de Difícil Cobertura (ODC).",
+      "Implementar un Empadronamiento biométrico nacional temporal, con expulsión para quienes no se empadronen."
+    ],
+    "Eduardo Artés": [
+      "Política general soberana y antiimperialista (no hay propuestas específicas en los extractos)."
+    ],
+    "Marco Enríquez-Ominami (ME-O)": [
+      "Controlar las fronteras con infraestructura inteligente (IA, cámaras térmicas, drones, fibra óptica).",
+      "Desarrollar una Task Force especializada en crimen fronterizo."
+    ],
+    "Johannes Kaiser": [
+      "Volver a penalizar el ingreso al país por pasos no habilitados.",
+      "Detener en flagrancia a los infractores y confinarlos en campamentos mientras se tramita la expulsión.",
+      "Negociar con Bolivia para que reciba a todo extranjero intentando ingresar ilegalmente.",
+      "Suspender toda ayuda y cooperación con Bolivia hasta que rectifique su actitud como facilitador de la inmigración ilegal."
+    ],
+    "Harold Mayne-Nicholls": [
+      "Adoptar una política migratoria humanitaria pero ordenada.",
+      "Agilizar la regularización de extranjeros con arraigo laboral y expulsar a quienes delinquen.",
+      "Fortalecer la vigilancia de fronteras con tecnología de punta (drones, sensores)."
+    ]
+  },
+  "Economía": {
+    "Evelyn Matthei": [
+      "Meta de crecimiento del 4% anual.",
+      "Reducir inmediatamente el impuesto corporativo al 23% (meta 18%) y rebajar impuesto a Pymes al 10%.",
+      "Crear contratos de invariabilidad tributaria de hasta 20 años.",
+      "Recortar US$8 mil millones en gastos.",
+      "Crear el 'Pase Pyme' (permiso provisorio de un año).",
+      "Impulsar el litio como concesible."
+    ],
+    "Franco Parisi": [
+      "Modificar evaluación de programas estatales priorizando la eficiencia (30%) y economía (30%).",
+      "Incorporar la suspensión de financiamiento para programas con dos evaluaciones negativas.",
+      "Impulsar la Ley de Delación Compensada ('Ley Topo') para erradicar la corrupción.",
+      "Eliminación del IVA en medicamentos y devolución universal del IVA sobre la canasta básica.",
+      "Concesionar la explotación del litio bajo licitación pública con dominio accionista estatal."
+    ],
+    "José Antonio Kast": [
+      "Acelerar el crecimiento económico para alcanzar el 4.5% anual.",
+      "Impulsar una batería de reducciones tributarias.",
+      "Crear un nuevo estatuto de inversión que otorgue seguridad jurídica y tributaria.",
+      "Ajustar y racionalizar el gasto público (ajuste del 3% en 36 meses).",
+      "Auditoría total del Estado."
+    ],
+    "Jeanette Jara": [
+      "Crear una Oficina Presidencial de Proyectos Estratégicos.",
+      "Meta de alcanzar 6 GW de sistemas de almacenamiento de energía para el año 2028.",
+      "Elevar la producción de litio en un 30% e impulsar una Empresa Nacional del Litio.",
+      "Reducción del 20% en las tarifas eléctricas de los hogares (Consumo Eléctrico Vital).",
+      "Restringir el cobro en UF para contratos de salud, educación y arriendo."
+    ],
+    "Eduardo Artés": [
+      "El sistema de propiedad será tripartito (estatal, mixta y privada/cooperativa), con el Estado como eje central coordinador.",
+      "Renacionalizar aquellas empresas que explotan las fuentes de materias primas estratégicas (cobre, litio, etc.).",
+      "Expropiar todos los monopolios nacionales y extranjeros de interés estratégico (sistema financiero, comercio exterior).",
+      "Implementar la planificación centralizada de la economía mediante sistemas quinquenales.",
+      "Suprimir los impuestos a los alimentos y los libros."
+    ],
+    "Marco Enríquez-Ominami (ME-O)": [
+      "Impulsar un Plan Nacional de Inversiones Estratégicas que movilice alrededor de 6 puntos del PIB.",
+      "Aumentar la carga tributaria en aproximadamente +3,5 puntos del PIB.",
+      "Aplicar un impuesto de 0,5% anual a las grandes fortunas (patrimonios > $5 millones de USD).",
+      "Implementar IVA diferenciado (0% para alimentos, medicamentos y libros).",
+      "Aplicar un impuesto verde y un impuesto al uso intensivo del agua.",
+      "Fortalecer BancoEstado como Banco de Desarrollo."
+    ],
+    "Johannes Kaiser": [
+      "0% de impuesto a utilidades reinvertidas.",
+      "Eliminación total del Impuesto Territorial (Contribuciones).",
+      "Implementar Invariabilidad Tributaria Corporativa por 50 años.",
+      "Reducir el número de ministerios de 25 a 9.",
+      "Eliminación total e irreversible de transferencias de fondos públicos a fundaciones y corporaciones privadas.",
+      "Alcanzar y mantener un superávit estructural de al menos 1% del PIB."
+    ],
+    "Harold Mayne-Nicholls": [
+      "Garantizar la seguridad jurídica, respetando el Estado de Derecho, los contratos y la propiedad privada.",
+      "Reforzar InvestChile para reducir la “permisología” (ventanilla única digital).",
+      "Modificar la regulación para asegurar que Chile cobre por todos los elementos que se exportan (además del cobre, ej. paladio, renio).",
+      "Proponer un 'Royalty por Innovación' para incentivar inversión minera en valor agregado.",
+      "Revisar exenciones tributarias regresivas y avanzar a impuestos verdes."
+    ]
+  },
+  "Seguridad": {
+    "Evelyn Matthei": [
+      "Inversión histórica de US$2.500 millones.",
+      "Aumentar en 10.000 la dotación de carabineros.",
+      "Crear UNICOT (Unidad de Cumplimiento) para combatir el crimen organizado y el terrorismo.",
+      "Instalar cámaras inteligentes con reconocimiento facial.",
+      "Construir cinco nuevas cárceles (tres de alta seguridad) y habilitar 32.000 nuevas plazas.",
+      "Segregación reforzada para jefes de organizaciones criminales."
+    ],
+    "Franco Parisi": [
+      "Impulsar una reforma para la separación estricta de funciones entre Carabineros (rol preventivo) y PDI (investigativo).",
+      "Evaluar la creación de una Policía Municipal Armada.",
+      "Creación de la ANICOT (Agencia Nacional de Inteligencia Integral contra el Crimen Organizado y Terrorismo), de perfil técnico-profesional y autónoma.",
+      "Arrendamiento de Barcos Cárceles para reos de alta peligrosidad (terroristas y crimen organizado).",
+      "Implementar el Plan ZAGLO (Unidad Táctica Especial 'Victoria') en la Macro Zona Sur."
+    ],
+    "José Antonio Kast": [
+      "Recuperar el Orden y la Autoridad.",
+      "Reforzar la tipificación del delito de pertenencia a una organización criminal.",
+      "Brindar un respaldo político, institucional y jurídico total a Carabineros y FF.AA..",
+      "Construir y mejorar cárceles, incluyendo prisiones de máxima seguridad para el crimen organizado.",
+      "Implementar un régimen especial de aislamiento y control para líderes criminales.",
+      "Desarrollar un Plan de Protección y Reparación para Víctimas del Terrorismo."
+    ],
+    "Jeanette Jara": [
+      "Traspasar competencias de control de armas a una nueva Agencia Nacional de Control de Armas (ANCA).",
+      "Crear una Guardia Municipal de Proximidad-Comunitaria (con formación bajo Carabineros).",
+      "Duplicar la capacidad instalada de escaneo de los containers que ingresan a los puertos.",
+      "Proyectar 10.000 nuevas plazas en 5 nuevas cárceles al 2033.",
+      "Implementar ley para el Fin a los Call Center del Delito (cortando toda comunicación de líderes con el exterior).",
+      "Duplicar la formación anual de Carabineros de Chile."
+    ],
+    "Eduardo Artés": [
+      "Refundar a las fuerzas armadas y las fuerzas de orden.",
+      "Liberación inmediata de todos los presos políticos del levantamiento de 2019 y los presos políticos mapuche.",
+      "Pena de muerte para los grandes capitalistas del crimen organizado (jefes de mafia y tráfico sexual).",
+      "Promover brigadas de defensa popular para luchar contra el crimen organizado en colaboración con la policía."
+    ],
+    "Marco Enríquez-Ominami (ME-O)": [
+      "Creación del Sistema Nacional de Inteligencia Criminal (SNIC) para anticipar y neutralizar redes criminales.",
+      "Controlar las fronteras con inteligencia e infraestructura inteligente.",
+      "Desarrollar Policía de Barrios (nueva división de Carabineros) con presencia estable.",
+      "Protección militar de infraestructura crítica (120 infraestructuras) para liberar capacidades policiales.",
+      "Triplicar la inversión en prevención y reinserción juvenil."
+    ],
+    "Johannes Kaiser": [
+      "Aplicar la teoría de la ventana rota (todo delito conllevará prisión y pérdida de prestaciones sociales).",
+      "Volver a penalizar el ingreso ilegal y detener en flagrancia.",
+      "Reactivación del Servicio Militar Obligatorio.",
+      "Aumento de 6.000 Carabineros y 1.600 Detectives."
+    ],
+    "Harold Mayne-Nicholls": [
+      "Implementación de un Comité Nacional de Seguridad que sesione semanalmente.",
+      "Apoyar con fuerza el levantamiento del secreto bancario para golpear las finanzas del crimen organizado.",
+      "Vigilancia de fronteras con tecnología de punta ('minas virtuales' o cercos electrónicos).",
+      "Aumentar la dotación de Carabineros desplegados.",
+      "Apoyo de personal militar en La Araucanía y zonas fronterizas.",
+      "Implementar 'Esquinas Deportivas' para prevención del delito en jóvenes."
+    ]
+  },
+  "Ciencia": {
+    "Evelyn Matthei": [
+      "Crear una Estrategia Nacional de Desarrollo Científico y Tecnológico.",
+      "Impulsar un plan público-privado para fomentar la investigación y el uso responsable de la Inteligencia Artificial (IA).",
+      "Desarrollar el primer satélite de comunicaciones (Programa Espacial Nacional)."
+    ],
+    "Franco Parisi": [
+      "Ampliar las modalidades de retribución para becarios ANID en el extranjero, permitiendo la retribución académica remota.",
+      "Fortalecer el ecosistema de innovación aplicada FONDEF.",
+      "Crear un Fondo Estratégico de Innovación Minera Público–Privado."
+    ],
+    "José Antonio Kast": [
+      "No hay propuestas específicas de Ciencia y Tecnología en los extractos proporcionados."
+    ],
+    "Jeanette Jara": [
+      "Impulsar el desarrollo digital para consolidar a Chile como Hub Digital del Cono Sur.",
+      "Capacitar a 100.000 personas en herramientas tecnológicas y a otras 50.000 en IA básica."
+    ],
+    "Eduardo Artés": [
+      "Retomar el proyecto Synco (Cybersyn), un sistema de control centralizado de la economía adaptado a la IA y big data.",
+      "La automatización, la robótica y la inteligencia artificial deben apoyar el proceso de industrialización del país.",
+      "Estudiar la factibilidad del desarrollo de la energía nuclear."
+    ],
+    "Marco Enríquez-Ominami (ME-O)": [
+      "Impulsar una Política Industrial Inteligente 2030 que priorice el procesamiento local de litio y minería verde, hidrógeno verde y desarrollo de software."
+    ],
+    "Johannes Kaiser": [
+      "No hay propuestas específicas de C&T, aunque se promueve la autonomía y la reducción de regulaciones (Ley Rastrillo y regla 5/1)."
+    ],
+    "Harold Mayne-Nicholls": [
+      "Meta de aumentar la inversión en I+D al 1% del PIB para 2030.",
+      "Instaurar la figura del 'Doctor en Empresa' para cofinanciar la contratación de doctores en pymes.",
+      "Crear una Oficina Nacional de Analítica de Datos e IA (GovTech Chile) para aplicar big data e IA en la gestión pública."
+    ]
+  },
+  "Empleo": {
+    "Evelyn Matthei": [
+      "Meta de crear 1.000.000 de empleos formales de calidad.",
+      "Avanzar hacia un impuesto negativo al ingreso o transferencias directas para personas de bajos ingresos con empleo formal.",
+      "Otorgar un subsidio de $200.000 por seis meses a las mujeres que consigan un empleo formal.",
+      "Establecer la contratación por horas con pleno acceso a seguridad social.",
+      "Avanzar hacia una verdadera sala cuna universal."
+    ],
+    "Franco Parisi": [
+      "Establecer el trabajo penitenciario obligatorio para que los reos retribuyan el daño social."
+    ],
+    "José Antonio Kast": [
+      "Implementar medidas para lograr el pleno empleo y la formalidad laboral.",
+      "Impulsar una Reforma Laboral Moderna que promueva la adaptabilidad laboral y los contratos flexibles.",
+      "Aumentar la participación laboral femenina y juvenil."
+    ],
+    "Jeanette Jara": [
+      "Crear una Agencia Nacional de Empleo que integre y modernice el sistema de capacitación, certificación e intermediación laboral.",
+      "Implementar el Plan Sala Cuna para Chile (eliminando la restricción a empresas con 20 o más trabajadoras).",
+      "Ampliar progresivamente el postnatal parental para hombres a un mes.",
+      "Avanzar hacia un ingreso vital de $750.000 mensuales (fórmula mixta).",
+      "Implementar la jornada de 40 horas en el sector público."
+    ],
+    "Eduardo Artés": [
+      "Promover constitucionalmente el derecho al trabajo y el deber de trabajar.",
+      "Establecer una jornada laboral semanal de 35 horas efectivas.",
+      "Impulsar un salario mínimo que permita resolver temas fundamentales (con control de precios).",
+      "Promover la supresión del trabajo a honorario (contractual) de forma gradual."
+    ],
+    "Marco Enríquez-Ominami (ME-O)": [
+      "Crear más de 1.200.000 empleos directos e indirectos.",
+      "Movilizar inversión privada en infraestructura y priorizar sectores intensivos en trabajo.",
+      "Generar 300.000 puestos de trabajo mediante la reforestación y restauración ecológica."
+    ],
+    "Johannes Kaiser": [
+      "Reducción gradual y ordenada de 200.000 empleados públicos en cuatro años.",
+      "Transformar el SENCE en una Unidad de Capacitación y Movilidad Laboral (UCML) basada en vouchers individuales."
+    ],
+    "Harold Mayne-Nicholls": [
+      "Crear al menos 500 mil nuevos empleos formales en cuatro años.",
+      "Impulsar un mejoramiento progresivo del salario mínimo concertado.",
+      "Ampliar el Ingreso Mínimo Garantizado.",
+      "Garantizar la cobertura universal de sala cuna desde los 2 años."
+    ]
+  },
+  "Relaciones Internacionales": {
+    "Evelyn Matthei": [
+      "Política exterior basada en la autonomía estratégica.",
+      "Mantener relaciones pragmáticas y diversificar los vínculos políticos y comerciales.",
+      "Priorizar la cooperación en seguridad para luchar contra el crimen organizado transnacional.",
+      "Reforzar la cooperación científica en la Antártica."
+    ],
+    "Franco Parisi": [
+      "Establecer que los nombramientos de embajadores se realicen considerando exclusivamente a profesionales de la Academia Diplomática Andrés Bello (carrera diplomática).",
+      "Establecer topes salariales para embajadores vinculados al sueldo presidencial."
+    ],
+    "José Antonio Kast": [
+      "No hay propuestas específicas de Relaciones Internacionales en los extractos, más allá del control soberano de fronteras."
+    ],
+    "Jeanette Jara": [
+      "Impulsar la paridad de género como principio estructurante del sistema político y del Estado."
+    ],
+    "Eduardo Artés": [
+      "Aplicar una política exterior soberana e independiente de los intereses imperialistas.",
+      "Ruptura de relaciones con la entidad sionista llamada “Israel”.",
+      "Condenar la OEA y solidarizar con Venezuela, Nicaragua y Cuba.",
+      "Buscar una coordinación de precios y producción con los países vecinos (Bolivia, Perú, Argentina) en materias primas.",
+      "Acercamiento fraternal con países socialistas (Cuba, RPDC, China, Vietnam, Laos)."
+    ],
+    "Marco Enríquez-Ominami (ME-O)": [
+      "No hay propuestas específicas de Relaciones Internacionales en los extractos proporcionados."
+    ],
+    "Johannes Kaiser": [
+      "Estrategia basada en la supremacía de la soberanía chilena y el enfoque en el bilateralismo.",
+      "Priorización de la Política Antártica y aumento de la inversión en investigación.",
+      "Suspender toda ayuda y cooperación con Bolivia hasta que rectifique su actitud como facilitador de la inmigración ilegal."
+    ],
+    "Harold Mayne-Nicholls": [
+      "No hay propuestas específicas de Relaciones Internacionales en los extractos, más allá de la protección fronteriza y la seguridad."
+    ]
+  }
+}
